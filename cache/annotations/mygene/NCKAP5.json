@@ -1,0 +1,25 @@
+{
+  "gene": "NCKAP5",
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:16+00:00",
+  "source": "MyGene.info v3",
+  "query": {
+    "symbol": "NCKAP5",
+    "species": "human"
+  },
+  "hit": {
+    "symbol": "NCKAP5",
+    "name": "NCK associated protein 5",
+    "summary": "Predicted to be involved in microtubule bundle formation and microtubule depolymerization. Predicted to be active in microtubule plus-end. [provided by Alliance of Genome Resources, Apr 2022]",
+    "entrezgene": "344148",
+    "type_of_gene": "protein-coding",
+    "genomic_pos": {
+      "chr": "2",
+      "end": 133641580,
+      "ensemblgene": "ENSG00000176771",
+      "start": 132671788,
+      "strand": -1
+    }
+  },
+  "total_hits": 1
+}

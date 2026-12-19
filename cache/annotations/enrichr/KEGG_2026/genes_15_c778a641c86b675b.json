@@ -1,0 +1,243 @@
+{
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:25+00:00",
+  "source": "Enrichr",
+  "library": "KEGG_2026",
+  "genes": [
+    "COL10A1",
+    "GOLM1",
+    "SPOCK2",
+    "RTKN2",
+    "KANK3",
+    "GPM6A",
+    "NCKAP5",
+    "SH3GL3",
+    "PCAT19",
+    "GRK5",
+    "CCM2L",
+    "CA4",
+    "AGER",
+    "SGCG",
+    "CCBE1"
+  ],
+  "terms": [
+    {
+      "rank": 1,
+      "term": "NITROGEN METABOLISM",
+      "p_value": 0.012678709933633063,
+      "odds_ratio": 89.14732142857143,
+      "combined_score": 389.38044082427126,
+      "overlap_genes": [
+        "CA4"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.09384038616286533
+    },
+    {
+      "rank": 2,
+      "term": "ENDOCYTOSIS",
+      "p_value": 0.014457229634905101,
+      "odds_ratio": 12.344590368980613,
+      "combined_score": 52.29860602951889,
+      "overlap_genes": [
+        "SH3GL3",
+        "GRK5"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.09384038616286533
+    },
+    {
+      "rank": 3,
+      "term": "PROXIMAL TUBULE BICARBONATE RECLAMATION",
+      "p_value": 0.015640064360477556,
+      "odds_ratio": 71.30357142857143,
+      "combined_score": 296.4745049823623,
+      "overlap_genes": [
+        "CA4"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.09384038616286533
+    },
+    {
+      "rank": 4,
+      "term": "VIRAL MYOCARDITIS",
+      "p_value": 0.049820691179205345,
+      "odds_ratio": 21.23454157782516,
+      "combined_score": 63.6892892034775,
+      "overlap_genes": [
+        "SGCG"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.1341921902718402
+    },
+    {
+      "rank": 5,
+      "term": "ARRHYTHMOGENIC RIGHT VENTRICULAR CARDIOMYOPATHY",
+      "p_value": 0.06261526327259834,
+      "odds_ratio": 16.722689075630253,
+      "combined_score": 46.33432734971711,
+      "overlap_genes": [
+        "SGCG"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.1341921902718402
+    },
+    {
+      "rank": 6,
+      "term": "MORPHINE ADDICTION",
+      "p_value": 0.06473199395678342,
+      "odds_ratio": 16.150162337662337,
+      "combined_score": 44.211064597664894,
+      "overlap_genes": [
+        "GRK5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.1341921902718402
+    },
+    {
+      "rank": 7,
+      "term": "HYPERTROPHIC CARDIOMYOPATHY",
+      "p_value": 0.07105545026536494,
+      "odds_ratio": 14.645066273932253,
+      "combined_score": 38.72587137976069,
+      "overlap_genes": [
+        "SGCG"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.1341921902718402
+    },
+    {
+      "rank": 8,
+      "term": "AGE-RAGE SIGNALING PATHWAY IN DIABETIC COMPLICATIONS",
+      "p_value": 0.07245523317560384,
+      "odds_ratio": 14.347763347763347,
+      "combined_score": 37.659813836990104,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.1341921902718402
+    },
+    {
+      "rank": 9,
+      "term": "PROTEIN DIGESTION AND ABSORPTION",
+      "p_value": 0.07385304727236812,
+      "odds_ratio": 14.062234794908063,
+      "combined_score": 36.6416559464346,
+      "overlap_genes": [
+        "COL10A1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.1341921902718402
+    },
+    {
+      "rank": 10,
+      "term": "DILATED CARDIOMYOPATHY",
+      "p_value": 0.074551216817689,
+      "odds_ratio": 13.923669467787114,
+      "combined_score": 36.14959023219432,
+      "overlap_genes": [
+        "SGCG"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.1341921902718402
+    },
+    {
+      "rank": 11,
+      "term": "EFFEROCYTOSIS",
+      "p_value": 0.11153123198964328,
+      "odds_ratio": 9.079212454212454,
+      "combined_score": 19.914804184755038,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.16931100548103944
+    },
+    {
+      "rank": 12,
+      "term": "NEUTROPHIL EXTRACELLULAR TRAP FORMATION",
+      "p_value": 0.11287400365402629,
+      "odds_ratio": 8.963381555153708,
+      "combined_score": 19.55346533005323,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.16931100548103944
+    },
+    {
+      "rank": 13,
+      "term": "CHEMOKINE SIGNALING PATHWAY",
+      "p_value": 0.1341024104022549,
+      "odds_ratio": 7.44172932330827,
+      "combined_score": 14.951561738142571,
+      "overlap_genes": [
+        "GRK5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.17887971967176636
+    },
+    {
+      "rank": 14,
+      "term": "DIABETIC CARDIOMYOPATHY",
+      "p_value": 0.1419400993027796,
+      "odds_ratio": 6.995403111739745,
+      "combined_score": 13.657476288454781,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.17887971967176636
+    },
+    {
+      "rank": 15,
+      "term": "LIPID AND ATHEROSCLEROSIS",
+      "p_value": 0.1490664330598053,
+      "odds_ratio": 6.630449362843729,
+      "combined_score": 12.62015340250281,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.17887971967176636
+    },
+    {
+      "rank": 16,
+      "term": "CYTOSKELETON IN MUSCLE CELLS",
+      "p_value": 0.15933345301733143,
+      "odds_ratio": 6.1621958827199,
+      "combined_score": 11.31845077841186,
+      "overlap_genes": [
+        "SGCG"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.17925013464449785
+    },
+    {
+      "rank": 17,
+      "term": "ALZHEIMER DISEASE",
+      "p_value": 0.2495472784513032,
+      "odds_ratio": 3.705026455026455,
+      "combined_score": 5.14297274596889,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.26422653012490926
+    },
+    {
+      "rank": 18,
+      "term": "PATHWAYS OF NEURODEGENERATION - MULTIPLE DISEASES",
+      "p_value": 0.2995731286440105,
+      "odds_ratio": 2.978785103785104,
+      "combined_score": 3.590617800049696,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.2995731286440105
+    }
+  ],
+  "n_terms_returned": 18
+}

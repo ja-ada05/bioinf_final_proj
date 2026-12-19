@@ -1,0 +1,25 @@
+{
+  "gene": "SPOCK2",
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:13+00:00",
+  "source": "MyGene.info v3",
+  "query": {
+    "symbol": "SPOCK2",
+    "species": "human"
+  },
+  "hit": {
+    "symbol": "SPOCK2",
+    "name": "SPARC (osteonectin), cwcv and kazal like domains proteoglycan 2",
+    "summary": "This gene encodes a protein which binds with glycosaminoglycans to form part of the extracellular matrix. The protein contains thyroglobulin type-1, follistatin-like, and calcium-binding domains, and has glycosaminoglycan attachment sites in the acidic C-terminal region. Three alternatively spliced transcript variants that encode different protein isoforms have been described for this gene. [provided by RefSeq, Oct 2011].",
+    "entrezgene": "9806",
+    "type_of_gene": "protein-coding",
+    "genomic_pos": {
+      "chr": "10",
+      "end": 72089032,
+      "ensemblgene": "ENSG00000107742",
+      "start": 72059016,
+      "strand": -1
+    }
+  },
+  "total_hits": 1
+}

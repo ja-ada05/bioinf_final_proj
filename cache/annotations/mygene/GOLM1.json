@@ -1,0 +1,25 @@
+{
+  "gene": "GOLM1",
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:11+00:00",
+  "source": "MyGene.info v3",
+  "query": {
+    "symbol": "GOLM1",
+    "species": "human"
+  },
+  "hit": {
+    "symbol": "GOLM1",
+    "name": "golgi membrane protein 1",
+    "summary": "The Golgi complex plays a key role in the sorting and modification of proteins exported from the endoplasmic reticulum. The protein encoded by this gene is a type II Golgi transmembrane protein. It processes proteins synthesized in the rough endoplasmic reticulum and assists in the transport of protein cargo through the Golgi apparatus. The expression of this gene has been observed to be upregulated in response to viral infection. Alternatively spliced transcript variants encoding the same protein have been described for this gene. [provided by RefSeq, Sep 2009].",
+    "entrezgene": "51280",
+    "type_of_gene": "protein-coding",
+    "genomic_pos": {
+      "chr": "9",
+      "end": 86100286,
+      "ensemblgene": "ENSG00000135052",
+      "start": 86014137,
+      "strand": -1
+    }
+  },
+  "total_hits": 1
+}

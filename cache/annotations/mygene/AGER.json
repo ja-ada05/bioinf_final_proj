@@ -1,0 +1,69 @@
+{
+  "gene": "AGER",
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:20+00:00",
+  "source": "MyGene.info v3",
+  "query": {
+    "symbol": "AGER",
+    "species": "human"
+  },
+  "hit": {
+    "symbol": "AGER",
+    "name": "advanced glycosylation end-product specific receptor",
+    "summary": "The advanced glycosylation end product (AGE) receptor encoded by this gene is a member of the immunoglobulin superfamily of cell surface receptors. It is a multiligand receptor, and besides AGE, interacts with other molecules implicated in homeostasis, development, and inflammation, and certain diseases, such as diabetes and Alzheimer's disease. Many alternatively spliced transcript variants encoding different isoforms, as well as non-protein-coding variants, have been described for this gene (PMID:18089847). [provided by RefSeq, May 2011].",
+    "entrezgene": "177",
+    "type_of_gene": "protein-coding",
+    "genomic_pos": [
+      {
+        "chr": "6",
+        "end": 32184365,
+        "ensemblgene": "ENSG00000204305",
+        "start": 32180963,
+        "strand": -1
+      },
+      {
+        "chr": "HSCHR6_MHC_MCF_CTG1",
+        "end": 3526343,
+        "ensemblgene": "ENSG00000230514",
+        "start": 3522987,
+        "strand": -1
+      },
+      {
+        "chr": "HSCHR6_MHC_QBL_CTG1",
+        "end": 3407525,
+        "ensemblgene": "ENSG00000206320",
+        "start": 3404169,
+        "strand": -1
+      },
+      {
+        "chr": "HSCHR6_MHC_SSTO_CTG1",
+        "end": 3500531,
+        "ensemblgene": "ENSG00000237405",
+        "start": 3497175,
+        "strand": -1
+      },
+      {
+        "chr": "HSCHR6_MHC_MANN_CTG1",
+        "end": 3489305,
+        "ensemblgene": "ENSG00000229058",
+        "start": 3485949,
+        "strand": -1
+      },
+      {
+        "chr": "HSCHR6_MHC_COX_CTG1",
+        "end": 3622676,
+        "ensemblgene": "ENSG00000234729",
+        "start": 3619320,
+        "strand": -1
+      },
+      {
+        "chr": "HSCHR6_MHC_APD_CTG1",
+        "end": 3516926,
+        "ensemblgene": "ENSG00000231268",
+        "start": 3513570,
+        "strand": -1
+      }
+    ]
+  },
+  "total_hits": 1
+}

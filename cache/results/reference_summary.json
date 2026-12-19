@@ -1,0 +1,309 @@
+{
+  "created_at": "2026-12-18T04:01:25+00:00",
+  "config": {
+    "method": "univariate_logistic",
+    "panel_size": 15,
+    "n_splits": 5,
+    "inner_splits": 4,
+    "random_state": 42,
+    "top_variance": 5000,
+    "n_estimators": 300,
+    "rank_n_estimators": 200,
+    "n_jobs": -1,
+    "n_bootstrap": 2000
+  },
+  "pooled_metrics": {
+    "auc": 0.979722222222222,
+    "accuracy": 0.9666666666666667,
+    "sensitivity": 0.9666666666666667,
+    "specificity": 0.9666666666666667,
+    "brier": 0.03271889892503914,
+    "threshold": 0.5,
+    "tn": 58,
+    "fp": 2,
+    "fn": 2,
+    "tp": 58
+  },
+  "bootstrap_95ci": {
+    "auc_95ci": [
+      0.9452777777777777,
+      0.9997222222222222
+    ],
+    "accuracy_95ci": [
+      0.9333333333333333,
+      0.9916666666666667
+    ]
+  },
+  "fold_metrics": [
+    {
+      "fold": 1,
+      "n_train": 96,
+      "n_test": 24,
+      "n_train_patients": 48,
+      "n_test_patients": 12,
+      "selected_alpha": NaN,
+      "auc": 0.9444444444444444,
+      "accuracy": 0.9166666666666666,
+      "sensitivity": 0.9166666666666666,
+      "specificity": 0.9166666666666666,
+      "brier": 0.08221477236598805,
+      "threshold": 0.5,
+      "tn": 11,
+      "fp": 1,
+      "fn": 1,
+      "tp": 11
+    },
+    {
+      "fold": 2,
+      "n_train": 96,
+      "n_test": 24,
+      "n_train_patients": 48,
+      "n_test_patients": 12,
+      "selected_alpha": NaN,
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "brier": 0.010542378845252692,
+      "threshold": 0.5,
+      "tn": 12,
+      "fp": 0,
+      "fn": 0,
+      "tp": 12
+    },
+    {
+      "fold": 3,
+      "n_train": 96,
+      "n_test": 24,
+      "n_train_patients": 48,
+      "n_test_patients": 12,
+      "selected_alpha": NaN,
+      "auc": 0.9791666666666666,
+      "accuracy": 0.9166666666666666,
+      "sensitivity": 0.9166666666666666,
+      "specificity": 0.9166666666666666,
+      "brier": 0.06525431005758806,
+      "threshold": 0.5,
+      "tn": 11,
+      "fp": 1,
+      "fn": 1,
+      "tp": 11
+    },
+    {
+      "fold": 4,
+      "n_train": 96,
+      "n_test": 24,
+      "n_train_patients": 48,
+      "n_test_patients": 12,
+      "selected_alpha": NaN,
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "brier": 0.0037322955509237663,
+      "threshold": 0.5,
+      "tn": 12,
+      "fp": 0,
+      "fn": 0,
+      "tp": 12
+    },
+    {
+      "fold": 5,
+      "n_train": 96,
+      "n_test": 24,
+      "n_train_patients": 48,
+      "n_test_patients": 12,
+      "selected_alpha": NaN,
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "brier": 0.0018507378054431372,
+      "threshold": 0.5,
+      "tn": 12,
+      "fp": 0,
+      "fn": 0,
+      "tp": 12
+    }
+  ],
+  "panel": [
+    {
+      "rank": 1,
+      "gene": "COL10A1",
+      "signed_weight": 1.4232784509658813,
+      "importance": 1.4232784509658813,
+      "direction": "higher in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 2,
+      "gene": "GOLM1",
+      "signed_weight": 1.2739992141723633,
+      "importance": 1.2739992141723633,
+      "direction": "higher in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 3,
+      "gene": "SPOCK2",
+      "signed_weight": -1.1079834699630737,
+      "importance": 1.1079834699630737,
+      "direction": "lower in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 4,
+      "gene": "RTKN2",
+      "signed_weight": -0.44954636693000793,
+      "importance": 0.44954636693000793,
+      "direction": "lower in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 5,
+      "gene": "KANK3",
+      "signed_weight": -0.3522666096687317,
+      "importance": 0.3522666096687317,
+      "direction": "lower in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 6,
+      "gene": "GPM6A",
+      "signed_weight": 0.29101136326789856,
+      "importance": 0.29101136326789856,
+      "direction": "higher in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 7,
+      "gene": "NCKAP5",
+      "signed_weight": -0.22805742919445038,
+      "importance": 0.22805742919445038,
+      "direction": "lower in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 8,
+      "gene": "SH3GL3",
+      "signed_weight": -0.22603163123130798,
+      "importance": 0.22603163123130798,
+      "direction": "lower in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 9,
+      "gene": "PCAT19",
+      "signed_weight": 0.17965078353881836,
+      "importance": 0.17965078353881836,
+      "direction": "higher in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 10,
+      "gene": "GRK5",
+      "signed_weight": -0.15993571281433105,
+      "importance": 0.15993571281433105,
+      "direction": "lower in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 11,
+      "gene": "CCM2L",
+      "signed_weight": -0.13757070899009705,
+      "importance": 0.13757070899009705,
+      "direction": "lower in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 12,
+      "gene": "CA4",
+      "signed_weight": -0.10985350608825684,
+      "importance": 0.10985350608825684,
+      "direction": "lower in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 13,
+      "gene": "AGER",
+      "signed_weight": -0.07829504460096359,
+      "importance": 0.07829504460096359,
+      "direction": "lower in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 14,
+      "gene": "SGCG",
+      "signed_weight": -0.04628494754433632,
+      "importance": 0.04628494754433632,
+      "direction": "lower in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    },
+    {
+      "rank": 15,
+      "gene": "CCBE1",
+      "signed_weight": -0.026896130293607712,
+      "importance": 0.026896130293607712,
+      "direction": "lower in tumor",
+      "weight_type": "logistic log-odds coefficient"
+    }
+  ],
+  "external": {
+    "scope": "exploratory cross-cancer transfer, not same-indication validation",
+    "n_arrays_raw": 78,
+    "n_patients": 36,
+    "n_raw_per_class": {
+      "normal": 39,
+      "tumor": 39
+    },
+    "n_arrays_after_deduplication": 72,
+    "n_dedup_per_class": {
+      "normal": 36,
+      "tumor": 36
+    },
+    "technical_replicates_removed": 6,
+    "replicate_patients": [
+      "30162",
+      "40728",
+      "41027"
+    ],
+    "auc_deduplicated": 0.9158950617283951,
+    "auc_all_arrays_sensitivity": 0.9250493096646942,
+    "brier_deduplicated": 0.41056686863807157,
+    "mean_prob_normal": 0.8772313003945682,
+    "mean_prob_tumor": 0.9933038949966431,
+    "prob_min": 0.058931659907102585,
+    "prob_max": 0.9998829364776611
+  },
+  "annotation_statuses": {
+    "mygene": [
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "enrichr": {
+      "KEGG_2026": "ok",
+      "GO_Biological_Process_2026": "ok"
+    }
+  },
+  "elapsed_seconds": 13.038320899999235,
+  "software": {
+    "python": "3.15.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.10.0",
+    "shap": "0.54.1"
+  }
+}

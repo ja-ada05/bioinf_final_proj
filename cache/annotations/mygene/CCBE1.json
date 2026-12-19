@@ -1,0 +1,25 @@
+{
+  "gene": "CCBE1",
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:23+00:00",
+  "source": "MyGene.info v3",
+  "query": {
+    "symbol": "CCBE1",
+    "species": "human"
+  },
+  "hit": {
+    "symbol": "CCBE1",
+    "name": "collagen and calcium binding EGF domains 1",
+    "summary": "This gene is thought to function in extracellular matrix remodeling and migration. It is predominantly expressed in the ovary, but down regulated in ovarian cancer cell lines and primary carcinomas, suggesting its role as a tumour suppressor. Mutations in this gene have been associated with Hennekam lymphangiectasia-lymphedema syndrome, a generalized lymphatic dysplasia in humans. [provided by RefSeq, Mar 2010].",
+    "entrezgene": "147372",
+    "type_of_gene": "protein-coding",
+    "genomic_pos": {
+      "chr": "18",
+      "end": 59698154,
+      "ensemblgene": "ENSG00000183287",
+      "start": 59430939,
+      "strand": -1
+    }
+  },
+  "total_hits": 1
+}

@@ -1,0 +1,1819 @@
+{
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:29+00:00",
+  "source": "Enrichr",
+  "library": "GO_Biological_Process_2026",
+  "genes": [
+    "COL10A1",
+    "GOLM1",
+    "SPOCK2",
+    "RTKN2",
+    "KANK3",
+    "GPM6A",
+    "NCKAP5",
+    "SH3GL3",
+    "PCAT19",
+    "GRK5",
+    "CCM2L",
+    "CA4",
+    "AGER",
+    "SGCG",
+    "CCBE1"
+  ],
+  "terms": [
+    {
+      "rank": 1,
+      "term": "Synapse Assembly (GO:0007416)",
+      "p_value": 0.002159214135851223,
+      "odds_ratio": 33.633136094674555,
+      "combined_score": 206.4405576145173,
+      "overlap_genes": [
+        "GPM6A",
+        "SPOCK2"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 2,
+      "term": "Cell Junction Assembly (GO:0034329)",
+      "p_value": 0.0029503191560754415,
+      "odds_ratio": 28.580877066858374,
+      "combined_score": 166.50767189744704,
+      "overlap_genes": [
+        "GPM6A",
+        "SPOCK2"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 3,
+      "term": "External Encapsulating Structure Organization (GO:0045229)",
+      "p_value": 0.0030574452255414677,
+      "odds_ratio": 28.05363443895554,
+      "combined_score": 162.4354697698338,
+      "overlap_genes": [
+        "SPOCK2",
+        "COL10A1"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 4,
+      "term": "Extracellular Structure Organization (GO:0043062)",
+      "p_value": 0.0030574452255414677,
+      "odds_ratio": 28.05363443895554,
+      "combined_score": 162.4354697698338,
+      "overlap_genes": [
+        "SPOCK2",
+        "COL10A1"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 5,
+      "term": "Positive Regulation of Dendritic Cell Differentiation (GO:2001200)",
+      "p_value": 0.00374469708393798,
+      "odds_ratio": 356.80357142857144,
+      "combined_score": 1993.609466758919,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 6,
+      "term": "Regulation of Monocyte Extravasation (GO:2000437)",
+      "p_value": 0.00374469708393798,
+      "odds_ratio": 356.80357142857144,
+      "combined_score": 1993.609466758919,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 7,
+      "term": "Venous Blood Vessel Morphogenesis (GO:0048845)",
+      "p_value": 0.004492068393214533,
+      "odds_ratio": 285.42857142857144,
+      "combined_score": 1542.8675927558304,
+      "overlap_genes": [
+        "CCBE1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 8,
+      "term": "Hexose Mediated Signaling (GO:0009757)",
+      "p_value": 0.005238916894144343,
+      "odds_ratio": 237.8452380952381,
+      "combined_score": 1249.0776854949,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 9,
+      "term": "Glucose Mediated Signaling Pathway (GO:0010255)",
+      "p_value": 0.005238916894144343,
+      "odds_ratio": 237.8452380952381,
+      "combined_score": 1249.0776854949,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 10,
+      "term": "Plasma Membrane Bounded Cell Projection Organization (GO:0120036)",
+      "p_value": 0.005718611687536059,
+      "odds_ratio": 20.207845134997452,
+      "combined_score": 104.35390264970577,
+      "overlap_genes": [
+        "GPM6A",
+        "AGER"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 11,
+      "term": "Venous Blood Vessel Development (GO:0060841)",
+      "p_value": 0.0059852428364459065,
+      "odds_ratio": 203.85714285714286,
+      "combined_score": 1043.434298452164,
+      "overlap_genes": [
+        "CCBE1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 12,
+      "term": "Regulation of CD4-positive, Alpha-Beta T Cell Activation (GO:2000514)",
+      "p_value": 0.0059852428364459065,
+      "odds_ratio": 203.85714285714286,
+      "combined_score": 1043.434298452164,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 13,
+      "term": "Nervous System Development (GO:0007399)",
+      "p_value": 0.006673231395809549,
+      "odds_ratio": 9.212594696969697,
+      "combined_score": 46.15188487408502,
+      "overlap_genes": [
+        "GPM6A",
+        "SH3GL3",
+        "SPOCK2"
+      ],
+      "overlap_count": 3,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 14,
+      "term": "Synapse Organization (GO:0050808)",
+      "p_value": 0.006697417955168179,
+      "odds_ratio": 18.593808630393998,
+      "combined_score": 93.08122344256823,
+      "overlap_genes": [
+        "GPM6A",
+        "SPOCK2"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 15,
+      "term": "Tachykinin Receptor Signaling Pathway (GO:0007217)",
+      "p_value": 0.006731046493869444,
+      "odds_ratio": 178.36607142857142,
+      "combined_score": 892.013120036697,
+      "overlap_genes": [
+        "GRK5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 16,
+      "term": "Negative Regulation of Long-Term Synaptic Potentiation (GO:1900272)",
+      "p_value": 0.0074763281564485876,
+      "odds_ratio": 158.53968253968253,
+      "combined_score": 776.212425317664,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 17,
+      "term": "Regulation of Leukocyte Mediated Cytotoxicity (GO:0001910)",
+      "p_value": 0.0074763281564485876,
+      "odds_ratio": 158.53968253968253,
+      "combined_score": 776.212425317664,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 18,
+      "term": "Neuron Development (GO:0048666)",
+      "p_value": 0.007581182269606363,
+      "odds_ratio": 17.415384615384614,
+      "combined_score": 85.02340749211139,
+      "overlap_genes": [
+        "GPM6A",
+        "AGER"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 19,
+      "term": "Heart Development (GO:0007507)",
+      "p_value": 0.007830934679926408,
+      "odds_ratio": 17.119273984442525,
+      "combined_score": 83.02288774610976,
+      "overlap_genes": [
+        "CCM2L",
+        "SGCG"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 20,
+      "term": "Positive Regulation of Protein Maturation (GO:1903319)",
+      "p_value": 0.008221088123671455,
+      "odds_ratio": 142.67857142857142,
+      "combined_score": 685.0073410932765,
+      "overlap_genes": [
+        "CCBE1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 21,
+      "term": "Positive Regulation of DNA-templated DNA Replication (GO:2000105)",
+      "p_value": 0.008221088123671455,
+      "odds_ratio": 142.67857142857142,
+      "combined_score": 685.0073410932765,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 22,
+      "term": "Extracellular Matrix Organization (GO:0030198)",
+      "p_value": 0.008866887744871491,
+      "odds_ratio": 16.02834008097166,
+      "combined_score": 75.74082180568841,
+      "overlap_genes": [
+        "SPOCK2",
+        "COL10A1"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 23,
+      "term": "Regulation of T Cell Mediated Immunity (GO:0002709)",
+      "p_value": 0.008965326705510297,
+      "odds_ratio": 129.7012987012987,
+      "combined_score": 611.4626002996463,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 24,
+      "term": "Positive Regulation of Heterotypic Cell-Cell Adhesion (GO:0034116)",
+      "p_value": 0.009709044215672634,
+      "odds_ratio": 118.88690476190476,
+      "combined_score": 551.0048324972125,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 25,
+      "term": "Regulation of Long-Term Synaptic Depression (GO:1900452)",
+      "p_value": 0.009709044215672634,
+      "odds_ratio": 118.88690476190476,
+      "combined_score": 551.0048324972125,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 26,
+      "term": "Positive Regulation of Cellular Extravasation (GO:0002693)",
+      "p_value": 0.009709044215672634,
+      "odds_ratio": 118.88690476190476,
+      "combined_score": 551.0048324972125,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 27,
+      "term": "Regulation of Dendritic Cell Differentiation (GO:2001198)",
+      "p_value": 0.009709044215672634,
+      "odds_ratio": 118.88690476190476,
+      "combined_score": 551.0048324972125,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 28,
+      "term": "Positive Regulation of Vascular Endothelial Growth Factor Signaling Pathway (GO:1900748)",
+      "p_value": 0.009709044215672634,
+      "odds_ratio": 118.88690476190476,
+      "combined_score": 551.0048324972125,
+      "overlap_genes": [
+        "CCBE1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0513192337114125
+    },
+    {
+      "rank": 29,
+      "term": "Astrocyte Activation (GO:0048143)",
+      "p_value": 0.0104522409709381,
+      "odds_ratio": 109.73626373626374,
+      "combined_score": 500.5003914455875,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.053031221261663604
+    },
+    {
+      "rank": 30,
+      "term": "Neuron Projection Development (GO:0031175)",
+      "p_value": 0.010917007599713785,
+      "odds_ratio": 14.349056603773585,
+      "combined_score": 64.82090720952162,
+      "overlap_genes": [
+        "GPM6A",
+        "AGER"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.053031221261663604
+    },
+    {
+      "rank": 31,
+      "term": "Positive Regulation of Leukocyte Differentiation (GO:1902107)",
+      "p_value": 0.01119491729246133,
+      "odds_ratio": 101.89285714285714,
+      "combined_score": 457.7328151534797,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.053031221261663604
+    },
+    {
+      "rank": 32,
+      "term": "Positive Regulation of Cellular Process (GO:0048522)",
+      "p_value": 0.01146621000252186,
+      "odds_ratio": 7.508152173913044,
+      "combined_score": 33.54905799375655,
+      "overlap_genes": [
+        "GRK5",
+        "SPOCK2",
+        "RTKN2"
+      ],
+      "overlap_count": 3,
+      "adjusted_p_value": 0.053031221261663604
+    },
+    {
+      "rank": 33,
+      "term": "Heart Process (GO:0003015)",
+      "p_value": 0.012678709933633063,
+      "odds_ratio": 89.14732142857143,
+      "combined_score": 389.38044082427126,
+      "overlap_genes": [
+        "SGCG"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.053612830576505524
+    },
+    {
+      "rank": 34,
+      "term": "Negative Regulation of Interleukin-10 Production (GO:0032693)",
+      "p_value": 0.012678709933633063,
+      "odds_ratio": 89.14732142857143,
+      "combined_score": 389.38044082427126,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.053612830576505524
+    },
+    {
+      "rank": 35,
+      "term": "Astrocyte Development (GO:0014002)",
+      "p_value": 0.012678709933633063,
+      "odds_ratio": 89.14732142857143,
+      "combined_score": 389.38044082427126,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.053612830576505524
+    },
+    {
+      "rank": 36,
+      "term": "Microtubule Depolymerization (GO:0007019)",
+      "p_value": 0.01341982690512007,
+      "odds_ratio": 83.89915966386555,
+      "combined_score": 361.6911269349327,
+      "overlap_genes": [
+        "NCKAP5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.05367930762048028
+    },
+    {
+      "rank": 37,
+      "term": "Negative Regulation of Actin Filament Polymerization (GO:0030837)",
+      "p_value": 0.01341982690512007,
+      "odds_ratio": 83.89915966386555,
+      "combined_score": 361.6911269349327,
+      "overlap_genes": [
+        "KANK3"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.05367930762048028
+    },
+    {
+      "rank": 38,
+      "term": "Positive Regulation of Activated T Cell Proliferation (GO:0042104)",
+      "p_value": 0.014900503788898576,
+      "odds_ratio": 75.06015037593986,
+      "combined_score": 315.7300332957057,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.05645681769147996
+    },
+    {
+      "rank": 39,
+      "term": "Regulation of Amyloid Precursor Protein Catabolic Process (GO:1902991)",
+      "p_value": 0.014900503788898576,
+      "odds_ratio": 75.06015037593986,
+      "combined_score": 315.7300332957057,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.05645681769147996
+    },
+    {
+      "rank": 40,
+      "term": "Bicarbonate Transport (GO:0015701)",
+      "p_value": 0.015640064360477556,
+      "odds_ratio": 71.30357142857143,
+      "combined_score": 296.4745049823623,
+      "overlap_genes": [
+        "CA4"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.05645681769147996
+    },
+    {
+      "rank": 41,
+      "term": "Regulation of Heterotypic Cell-Cell Adhesion (GO:0034114)",
+      "p_value": 0.015640064360477556,
+      "odds_ratio": 71.30357142857143,
+      "combined_score": 296.4745049823623,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.05645681769147996
+    },
+    {
+      "rank": 42,
+      "term": "Positive Regulation of Protein Processing (GO:0010954)",
+      "p_value": 0.016379106794774147,
+      "odds_ratio": 67.9047619047619,
+      "combined_score": 279.20731867751766,
+      "overlap_genes": [
+        "CCBE1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.05757748749919628
+    },
+    {
+      "rank": 43,
+      "term": "Positive Regulation of p38MAPK Cascade (GO:1900745)",
+      "p_value": 0.017117631418679974,
+      "odds_ratio": 64.81493506493507,
+      "combined_score": 263.6442288281798,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.05757748749919628
+    },
+    {
+      "rank": 44,
+      "term": "Positive Regulation of DNA Replication (GO:0045740)",
+      "p_value": 0.017117631418679974,
+      "odds_ratio": 64.81493506493507,
+      "combined_score": 263.6442288281798,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.05757748749919628
+    },
+    {
+      "rank": 45,
+      "term": "Microglial Cell Activation (GO:0001774)",
+      "p_value": 0.017855638565236642,
+      "odds_ratio": 61.993788819875775,
+      "combined_score": 249.55202523941097,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0578312155722576
+    },
+    {
+      "rank": 46,
+      "term": "Positive Regulation of Amyloid Precursor Protein Catabolic Process (GO:1902993)",
+      "p_value": 0.018593128566787336,
+      "odds_ratio": 59.407738095238095,
+      "combined_score": 236.73765001047641,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0578312155722576
+    },
+    {
+      "rank": 47,
+      "term": "Positive Regulation of Filopodium Assembly (GO:0051491)",
+      "p_value": 0.019330101754838777,
+      "odds_ratio": 57.02857142857143,
+      "combined_score": 225.0399736139121,
+      "overlap_genes": [
+        "GPM6A"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0578312155722576
+    },
+    {
+      "rank": 48,
+      "term": "Regulation of Protein Processing (GO:0070613)",
+      "p_value": 0.019330101754838777,
+      "odds_ratio": 57.02857142857143,
+      "combined_score": 225.0399736139121,
+      "overlap_genes": [
+        "CCBE1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0578312155722576
+    },
+    {
+      "rank": 49,
+      "term": "Negative Regulation of Protein Polymerization (GO:0032272)",
+      "p_value": 0.019330101754838777,
+      "odds_ratio": 57.02857142857143,
+      "combined_score": 225.0399736139121,
+      "overlap_genes": [
+        "KANK3"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0578312155722576
+    },
+    {
+      "rank": 50,
+      "term": "Protein Depolymerization (GO:0051261)",
+      "p_value": 0.020802499021418883,
+      "odds_ratio": 52.7989417989418,
+      "combined_score": 204.47351966705395,
+      "overlap_genes": [
+        "NCKAP5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0578312155722576
+    },
+    {
+      "rank": 51,
+      "term": "Regulation of DNA-templated DNA Replication (GO:0090329)",
+      "p_value": 0.020802499021418883,
+      "odds_ratio": 52.7989417989418,
+      "combined_score": 204.47351966705395,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0578312155722576
+    },
+    {
+      "rank": 52,
+      "term": "Regulation of Vascular Endothelial Growth Factor Signaling Pathway (GO:1900746)",
+      "p_value": 0.020802499021418883,
+      "odds_ratio": 52.7989417989418,
+      "combined_score": 204.47351966705395,
+      "overlap_genes": [
+        "CCBE1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0578312155722576
+    },
+    {
+      "rank": 53,
+      "term": "Positive Regulation of Vascular Endothelial Growth Factor Production (GO:0010575)",
+      "p_value": 0.020802499021418883,
+      "odds_ratio": 52.7989417989418,
+      "combined_score": 204.47351966705395,
+      "overlap_genes": [
+        "CCBE1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0578312155722576
+    },
+    {
+      "rank": 54,
+      "term": "Microtubule Polymerization or Depolymerization (GO:0031109)",
+      "p_value": 0.02153792376580922,
+      "odds_ratio": 50.910714285714285,
+      "combined_score": 195.39226686727991,
+      "overlap_genes": [
+        "NCKAP5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0578312155722576
+    },
+    {
+      "rank": 55,
+      "term": "Regulation of Vascular Endothelial Growth Factor Production (GO:0010574)",
+      "p_value": 0.022272833024450562,
+      "odds_ratio": 49.152709359605915,
+      "combined_score": 186.9959576603662,
+      "overlap_genes": [
+        "CCBE1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0578312155722576
+    },
+    {
+      "rank": 56,
+      "term": "Regulation of Long-Term Synaptic Potentiation (GO:1900271)",
+      "p_value": 0.022272833024450562,
+      "odds_ratio": 49.152709359605915,
+      "combined_score": 186.9959576603662,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0578312155722576
+    },
+    {
+      "rank": 57,
+      "term": "Negative Regulation of Cytoskeleton Organization (GO:0051494)",
+      "p_value": 0.022272833024450562,
+      "odds_ratio": 49.152709359605915,
+      "combined_score": 186.9959576603662,
+      "overlap_genes": [
+        "KANK3"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0578312155722576
+    },
+    {
+      "rank": 58,
+      "term": "Positive Regulation of Locomotion (GO:0040017)",
+      "p_value": 0.024474471226601,
+      "odds_ratio": 44.53794642857143,
+      "combined_score": 165.24133492847943,
+      "overlap_genes": [
+        "SPOCK2"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06214583971458831
+    },
+    {
+      "rank": 59,
+      "term": "Positive Regulation of Interleukin-12 Production (GO:0032735)",
+      "p_value": 0.025207321878441238,
+      "odds_ratio": 43.18614718614719,
+      "combined_score": 158.95183056590525,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06214583971458831
+    },
+    {
+      "rank": 60,
+      "term": "Regulation of Activated T Cell Proliferation (GO:0046006)",
+      "p_value": 0.025207321878441238,
+      "odds_ratio": 43.18614718614719,
+      "combined_score": 158.95183056590525,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06214583971458831
+    },
+    {
+      "rank": 61,
+      "term": "Regulation of p38MAPK Cascade (GO:1900744)",
+      "p_value": 0.02667148204996858,
+      "odds_ratio": 40.714285714285715,
+      "combined_score": 147.55510087647235,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06214583971458831
+    },
+    {
+      "rank": 62,
+      "term": "Positive Regulation of Mononuclear Cell Migration (GO:0071677)",
+      "p_value": 0.02667148204996858,
+      "odds_ratio": 40.714285714285715,
+      "combined_score": 147.55510087647235,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06214583971458831
+    },
+    {
+      "rank": 63,
+      "term": "Macrophage Activation (GO:0042116)",
+      "p_value": 0.02740279223681544,
+      "odds_ratio": 39.58134920634921,
+      "combined_score": 142.37848146420913,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06214583971458831
+    },
+    {
+      "rank": 64,
+      "term": "Regulation of T Cell Mediated Cytotoxicity (GO:0001914)",
+      "p_value": 0.02740279223681544,
+      "odds_ratio": 39.58134920634921,
+      "combined_score": 142.37848146420913,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06214583971458831
+    },
+    {
+      "rank": 65,
+      "term": "Cellular Response to Amyloid-Beta (GO:1904646)",
+      "p_value": 0.02740279223681544,
+      "odds_ratio": 39.58134920634921,
+      "combined_score": 142.37848146420913,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06214583971458831
+    },
+    {
+      "rank": 66,
+      "term": "Cellular Response to Glucose Stimulus (GO:0071333)",
+      "p_value": 0.028133589600523087,
+      "odds_ratio": 38.50965250965251,
+      "combined_score": 137.5099227922053,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06214583971458831
+    },
+    {
+      "rank": 67,
+      "term": "Regulation of Blood Circulation (GO:1903522)",
+      "p_value": 0.028133589600523087,
+      "odds_ratio": 38.50965250965251,
+      "combined_score": 137.5099227922053,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06214583971458831
+    },
+    {
+      "rank": 68,
+      "term": "Positive Regulation of Cytokine Production (GO:0001819)",
+      "p_value": 0.02876707480346904,
+      "odds_ratio": 8.482713915298184,
+      "combined_score": 30.10111206284204,
+      "overlap_genes": [
+        "CCBE1",
+        "AGER"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.06256942548482254
+    },
+    {
+      "rank": 69,
+      "term": "Regulation of Filopodium Assembly (GO:0051489)",
+      "p_value": 0.029593647188767416,
+      "odds_ratio": 36.53113553113553,
+      "combined_score": 128.5967411966507,
+      "overlap_genes": [
+        "GPM6A"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06256942548482254
+    },
+    {
+      "rank": 70,
+      "term": "Camera-type Eye Development (GO:0043010)",
+      "p_value": 0.029593647188767416,
+      "odds_ratio": 36.53113553113553,
+      "combined_score": 128.5967411966507,
+      "overlap_genes": [
+        "SGCG"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06256942548482254
+    },
+    {
+      "rank": 71,
+      "term": "Heart Contraction (GO:0060047)",
+      "p_value": 0.031051657467510044,
+      "odds_ratio": 34.745644599303134,
+      "combined_score": 120.64046002701039,
+      "overlap_genes": [
+        "SGCG"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06443047346573709
+    },
+    {
+      "rank": 72,
+      "term": "Striated Muscle Tissue Development (GO:0014706)",
+      "p_value": 0.031779895695937886,
+      "odds_ratio": 33.916666666666664,
+      "combined_score": 116.97591748147126,
+      "overlap_genes": [
+        "SGCG"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06443047346573709
+    },
+    {
+      "rank": 73,
+      "term": "Positive Regulation of Proteolysis (GO:0045862)",
+      "p_value": 0.031779895695937886,
+      "odds_ratio": 33.916666666666664,
+      "combined_score": 116.97591748147126,
+      "overlap_genes": [
+        "CCBE1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06443047346573709
+    },
+    {
+      "rank": 74,
+      "term": "Regulation of Cell-Substrate Adhesion (GO:0010810)",
+      "p_value": 0.03396154672519881,
+      "odds_ratio": 31.650793650793652,
+      "combined_score": 107.05964425258333,
+      "overlap_genes": [
+        "SPOCK2"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06527673916012239
+    },
+    {
+      "rank": 75,
+      "term": "Regulation of Chemokine Production (GO:0032642)",
+      "p_value": 0.03396154672519881,
+      "odds_ratio": 31.650793650793652,
+      "combined_score": 107.05964425258333,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06527673916012239
+    },
+    {
+      "rank": 76,
+      "term": "Response to Amyloid-Beta (GO:1904645)",
+      "p_value": 0.03396154672519881,
+      "odds_ratio": 31.650793650793652,
+      "combined_score": 107.05964425258333,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06527673916012239
+    },
+    {
+      "rank": 77,
+      "term": "Positive Regulation of Non-Canonical NF-kappaB Signal Transduction (GO:1901224)",
+      "p_value": 0.03396154672519881,
+      "odds_ratio": 31.650793650793652,
+      "combined_score": 107.05964425258333,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06527673916012239
+    },
+    {
+      "rank": 78,
+      "term": "Blood Circulation (GO:0008015)",
+      "p_value": 0.0354134310062899,
+      "odds_ratio": 30.300911854103344,
+      "combined_score": 101.22516915069231,
+      "overlap_genes": [
+        "SGCG"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06719471524270391
+    },
+    {
+      "rank": 79,
+      "term": "Regulation of Interleukin-12 Production (GO:0032655)",
+      "p_value": 0.03686327859360632,
+      "odds_ratio": 29.06122448979592,
+      "combined_score": 95.91771596133705,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06784074436885067
+    },
+    {
+      "rank": 80,
+      "term": "Regulation of Interleukin-10 Production (GO:0032653)",
+      "p_value": 0.03758743944760645,
+      "odds_ratio": 28.478571428571428,
+      "combined_score": 93.44062326514334,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06784074436885067
+    },
+    {
+      "rank": 81,
+      "term": "Positive Regulation of Cell-Cell Adhesion (GO:0022409)",
+      "p_value": 0.03758743944760645,
+      "odds_ratio": 28.478571428571428,
+      "combined_score": 93.44062326514334,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06784074436885067
+    },
+    {
+      "rank": 82,
+      "term": "Stem Cell Differentiation (GO:0048863)",
+      "p_value": 0.03758743944760645,
+      "odds_ratio": 28.478571428571428,
+      "combined_score": 93.44062326514334,
+      "overlap_genes": [
+        "GPM6A"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06784074436885067
+    },
+    {
+      "rank": 83,
+      "term": "Blood Vessel Morphogenesis (GO:0048514)",
+      "p_value": 0.03831109212243645,
+      "odds_ratio": 27.9187675070028,
+      "combined_score": 91.07146109214371,
+      "overlap_genes": [
+        "CCBE1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06831375462795897
+    },
+    {
+      "rank": 84,
+      "term": "Cardiac Muscle Tissue Development (GO:0048738)",
+      "p_value": 0.03903423694583945,
+      "odds_ratio": 27.380494505494507,
+      "combined_score": 88.80359995755282,
+      "overlap_genes": [
+        "SGCG"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.06877460795219331
+    },
+    {
+      "rank": 85,
+      "term": "Microtubule Bundle Formation (GO:0001578)",
+      "p_value": 0.04047900435479814,
+      "odds_ratio": 26.363756613756614,
+      "combined_score": 84.5478253280487,
+      "overlap_genes": [
+        "NCKAP5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.07008842397077328
+    },
+    {
+      "rank": 86,
+      "term": "Positive Regulation of Interleukin-1 Beta Production (GO:0032731)",
+      "p_value": 0.04120062760444105,
+      "odds_ratio": 25.883116883116884,
+      "combined_score": 82.54907099640234,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.07008842397077328
+    },
+    {
+      "rank": 87,
+      "term": "Plasma Membrane Bounded Cell Projection Morphogenesis (GO:0120039)",
+      "p_value": 0.04120062760444105,
+      "odds_ratio": 25.883116883116884,
+      "combined_score": 82.54907099640234,
+      "overlap_genes": [
+        "GPM6A"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.07008842397077328
+    },
+    {
+      "rank": 88,
+      "term": "Positive Regulation of Chemokine Production (GO:0032722)",
+      "p_value": 0.04192174431785375,
+      "odds_ratio": 25.419642857142858,
+      "combined_score": 80.62985215473387,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.07050475180729948
+    },
+    {
+      "rank": 89,
+      "term": "Heart Morphogenesis (GO:0003007)",
+      "p_value": 0.04264235482763042,
+      "odds_ratio": 24.972431077694235,
+      "combined_score": 78.78570447797571,
+      "overlap_genes": [
+        "CCM2L"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.07091088218527307
+    },
+    {
+      "rank": 90,
+      "term": "Sprouting Angiogenesis (GO:0002040)",
+      "p_value": 0.04336245946904513,
+      "odds_ratio": 24.54064039408867,
+      "combined_score": 77.0124855419272,
+      "overlap_genes": [
+        "CCBE1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.07130715557131866
+    },
+    {
+      "rank": 91,
+      "term": "Muscle Organ Development (GO:0007517)",
+      "p_value": 0.044082058563485634,
+      "odds_ratio": 24.123486682808718,
+      "combined_score": 75.30634662640054,
+      "overlap_genes": [
+        "SGCG"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0716938974439107
+    },
+    {
+      "rank": 92,
+      "term": "Positive Regulation of Interleukin-1 Production (GO:0032732)",
+      "p_value": 0.04623782587518898,
+      "odds_ratio": 22.952764976958527,
+      "combined_score": 70.5558142686329,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.07438258945139097
+    },
+    {
+      "rank": 93,
+      "term": "Neuron Migration (GO:0001764)",
+      "p_value": 0.04695540607963746,
+      "odds_ratio": 22.58730158730159,
+      "combined_score": 69.0845479012675,
+      "overlap_genes": [
+        "GPM6A"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.07472473225576715
+    },
+    {
+      "rank": 94,
+      "term": "Positive Regulation of T Cell Proliferation (GO:0042102)",
+      "p_value": 0.049105124607314005,
+      "odds_ratio": 21.557359307359306,
+      "combined_score": 64.96939440904092,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.07650061517771024
+    },
+    {
+      "rank": 95,
+      "term": "Regulation of Cell Communication (GO:0010646)",
+      "p_value": 0.049105124607314005,
+      "odds_ratio": 21.557359307359306,
+      "combined_score": 64.96939440904092,
+      "overlap_genes": [
+        "GRK5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.07650061517771024
+    },
+    {
+      "rank": 96,
+      "term": "Positive Regulation of Cell Population Proliferation (GO:0008284)",
+      "p_value": 0.050213496173392234,
+      "odds_ratio": 6.198664971392244,
+      "combined_score": 18.54312923016875,
+      "overlap_genes": [
+        "GRK5",
+        "RTKN2"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.0771061006603692
+    },
+    {
+      "rank": 97,
+      "term": "Eye Development (GO:0001654)",
+      "p_value": 0.050535755162539275,
+      "odds_ratio": 20.92121848739496,
+      "combined_score": 62.4513889160488,
+      "overlap_genes": [
+        "SGCG"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0771061006603692
+    },
+    {
+      "rank": 98,
+      "term": "Negative Regulation of Supramolecular Fiber Organization (GO:1902904)",
+      "p_value": 0.05410354769023977,
+      "odds_ratio": 19.483365949119374,
+      "combined_score": 56.830163492521734,
+      "overlap_genes": [
+        "KANK3"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.08170739855260699
+    },
+    {
+      "rank": 99,
+      "term": "Regulation of Actin Filament Polymerization (GO:0030833)",
+      "p_value": 0.0548156030017759,
+      "odds_ratio": 19.219111969111967,
+      "combined_score": 55.808080626806756,
+      "overlap_genes": [
+        "KANK3"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.08194655802285691
+    },
+    {
+      "rank": 100,
+      "term": "Regulation of Non-Canonical NF-kappaB Signal Transduction (GO:1901222)",
+      "p_value": 0.05623821306458685,
+      "odds_ratio": 18.711466165413533,
+      "combined_score": 53.854571105438765,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0826315463880365
+    },
+    {
+      "rank": 101,
+      "term": "Positive Regulation of Interleukin-6 Production (GO:0032755)",
+      "p_value": 0.05694876845661975,
+      "odds_ratio": 18.467532467532468,
+      "combined_score": 52.920620399451245,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0826315463880365
+    },
+    {
+      "rank": 102,
+      "term": "Regulation of Plasma Membrane Bounded Cell Projection Assembly (GO:0120032)",
+      "p_value": 0.05694876845661975,
+      "odds_ratio": 18.467532467532468,
+      "combined_score": 52.920620399451245,
+      "overlap_genes": [
+        "GPM6A"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0826315463880365
+    },
+    {
+      "rank": 103,
+      "term": "Regulation of G Protein-Coupled Receptor Signaling Pathway (GO:0008277)",
+      "p_value": 0.05978600004696535,
+      "odds_ratio": 17.552028218694886,
+      "combined_score": 49.44377841836203,
+      "overlap_genes": [
+        "GRK5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.08590609715486283
+    },
+    {
+      "rank": 104,
+      "term": "Regulation of Interleukin-1 Beta Production (GO:0032651)",
+      "p_value": 0.06190869336299769,
+      "odds_ratio": 16.922619047619047,
+      "combined_score": 47.08032820576258,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0872617773116539
+    },
+    {
+      "rank": 105,
+      "term": "Positive Regulation of JNK Cascade (GO:0046330)",
+      "p_value": 0.06190869336299769,
+      "odds_ratio": 16.922619047619047,
+      "combined_score": 47.08032820576258,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.0872617773116539
+    },
+    {
+      "rank": 106,
+      "term": "Vascular Transport (GO:0010232)",
+      "p_value": 0.06261526327259834,
+      "odds_ratio": 16.722689075630253,
+      "combined_score": 46.33432734971711,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.08742508456928824
+    },
+    {
+      "rank": 107,
+      "term": "Positive Regulation of Synaptic Transmission (GO:0050806)",
+      "p_value": 0.06402691324948269,
+      "odds_ratio": 16.336617405582924,
+      "combined_score": 44.90040493421904,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.08774058482336518
+    },
+    {
+      "rank": 108,
+      "term": "Transport Across Blood-Brain Barrier (GO:0150104)",
+      "p_value": 0.06402691324948269,
+      "odds_ratio": 16.336617405582924,
+      "combined_score": 44.90040493421904,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.08774058482336518
+    },
+    {
+      "rank": 109,
+      "term": "Positive Regulation of Plasma Membrane Bounded Cell Projection Assembly (GO:0120034)",
+      "p_value": 0.06895207872992087,
+      "odds_ratio": 15.114741641337385,
+      "combined_score": 40.422011468219154,
+      "overlap_genes": [
+        "GPM6A"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.09362300598191092
+    },
+    {
+      "rank": 110,
+      "term": "Phagocytosis (GO:0006909)",
+      "p_value": 0.07105545026536494,
+      "odds_ratio": 14.645066273932253,
+      "combined_score": 38.72587137976069,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.09474060035381993
+    },
+    {
+      "rank": 111,
+      "term": "Positive Regulation of Tumor Necrosis Factor Production (GO:0032760)",
+      "p_value": 0.07105545026536494,
+      "odds_ratio": 14.645066273932253,
+      "combined_score": 38.72587137976069,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.09474060035381993
+    },
+    {
+      "rank": 112,
+      "term": "Hemopoiesis (GO:0030097)",
+      "p_value": 0.07385304727236812,
+      "odds_ratio": 14.062234794908063,
+      "combined_score": 36.6416559464346,
+      "overlap_genes": [
+        "RTKN2"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.09672788492310161
+    },
+    {
+      "rank": 113,
+      "term": "Positive Regulation of Tumor Necrosis Factor Superfamily Cytokine Production (GO:1903557)",
+      "p_value": 0.07385304727236812,
+      "odds_ratio": 14.062234794908063,
+      "combined_score": 36.6416559464346,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.09672788492310161
+    },
+    {
+      "rank": 114,
+      "term": "Regulation of Interleukin-6 Production (GO:0032675)",
+      "p_value": 0.08289102619078825,
+      "odds_ratio": 12.450501253132833,
+      "combined_score": 31.004592702550898,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.10761291119505843
+    },
+    {
+      "rank": 115,
+      "term": "Organic Anion Transport (GO:0015711)",
+      "p_value": 0.0842741558805734,
+      "odds_ratio": 12.23460591133005,
+      "combined_score": 30.264500368693557,
+      "overlap_genes": [
+        "CA4"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.108457174524564
+    },
+    {
+      "rank": 116,
+      "term": "Regulation of JNK Cascade (GO:0046328)",
+      "p_value": 0.08772346723700694,
+      "odds_ratio": 11.726092089728454,
+      "combined_score": 28.53621702932384,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.11192304440583645
+    },
+    {
+      "rank": 117,
+      "term": "Regulation of Cell Motility (GO:2000145)",
+      "p_value": 0.09116064916464671,
+      "odds_ratio": 11.257936507936508,
+      "combined_score": 26.96424346033221,
+      "overlap_genes": [
+        "SPOCK2"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.11531432543904027
+    },
+    {
+      "rank": 118,
+      "term": "Regulation of Cell Adhesion (GO:0030155)",
+      "p_value": 0.10139981372001562,
+      "odds_ratio": 10.052684903748734,
+      "combined_score": 23.00741934663807,
+      "overlap_genes": [
+        "SPOCK2"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.1271794273776467
+    },
+    {
+      "rank": 119,
+      "term": "Modulation of Chemical Synaptic Transmission (GO:0050804)",
+      "p_value": 0.10275687174219132,
+      "odds_ratio": 9.91108891108891,
+      "combined_score": 22.55158813317602,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.1277984623348262
+    },
+    {
+      "rank": 120,
+      "term": "Regulation of Tumor Necrosis Factor Production (GO:0032680)",
+      "p_value": 0.10411201679751728,
+      "odds_ratio": 9.773399014778326,
+      "combined_score": 22.11024208758202,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.12840482071693798
+    },
+    {
+      "rank": 121,
+      "term": "Positive Regulation of ERK1 and ERK2 Cascade (GO:0070374)",
+      "p_value": 0.11220285476030056,
+      "odds_ratio": 9.020928116469518,
+      "combined_score": 19.732800726782376,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.13723985540929323
+    },
+    {
+      "rank": 122,
+      "term": "Regulation of Cell Population Proliferation (GO:0042127)",
+      "p_value": 0.11340962605326116,
+      "odds_ratio": 3.8133995037220845,
+      "combined_score": 8.300813577148158,
+      "overlap_genes": [
+        "GRK5",
+        "RTKN2"
+      ],
+      "overlap_count": 2,
+      "adjusted_p_value": 0.13757889062198894
+    },
+    {
+      "rank": 123,
+      "term": "Cellular Response to Nitrogen Compound (GO:1901699)",
+      "p_value": 0.11755880336673992,
+      "odds_ratio": 8.58008658008658,
+      "combined_score": 18.3683919207857,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.14031212014739927
+    },
+    {
+      "rank": 124,
+      "term": "Neuron Projection Morphogenesis (GO:0048812)",
+      "p_value": 0.11755880336673992,
+      "odds_ratio": 8.58008658008658,
+      "combined_score": 18.3683919207857,
+      "overlap_genes": [
+        "GPM6A"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.14031212014739927
+    },
+    {
+      "rank": 125,
+      "term": "Skeletal System Development (GO:0001501)",
+      "p_value": 0.11955949751857707,
+      "odds_ratio": 8.425595238095237,
+      "combined_score": 17.895468391665823,
+      "overlap_genes": [
+        "COL10A1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.14155844506199525
+    },
+    {
+      "rank": 126,
+      "term": "Membrane Organization (GO:0061024)",
+      "p_value": 0.13344626264549653,
+      "odds_ratio": 7.481481481481482,
+      "combined_score": 15.068125727921293,
+      "overlap_genes": [
+        "SH3GL3"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.15674640374232926
+    },
+    {
+      "rank": 127,
+      "term": "Positive Regulation of Protein Metabolic Process (GO:0051247)",
+      "p_value": 0.13802956917585696,
+      "odds_ratio": 7.211734693877551,
+      "combined_score": 14.281306966998091,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.16035161425613823
+    },
+    {
+      "rank": 128,
+      "term": "Regulation of Cell Differentiation (GO:0045595)",
+      "p_value": 0.13868247719449792,
+      "odds_ratio": 7.174764321972444,
+      "combined_score": 14.174236923314213,
+      "overlap_genes": [
+        "SPOCK2"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.16035161425613823
+    },
+    {
+      "rank": 129,
+      "term": "Negative Regulation of Cytokine Production (GO:0001818)",
+      "p_value": 0.13998690873161904,
+      "odds_ratio": 7.101938262742283,
+      "combined_score": 13.963876250165317,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.1606051355990668
+    },
+    {
+      "rank": 130,
+      "term": "Generation of Neurons (GO:0048699)",
+      "p_value": 0.14388914905791758,
+      "odds_ratio": 6.89198606271777,
+      "combined_score": 13.361576594056789,
+      "overlap_genes": [
+        "GPM6A"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.16381226200439847
+    },
+    {
+      "rank": 131,
+      "term": "Regulation of ERK1 and ERK2 Cascade (GO:0070372)",
+      "p_value": 0.158695166887882,
+      "odds_ratio": 6.18953634085213,
+      "combined_score": 11.393513468136439,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.17928919617867586
+    },
+    {
+      "rank": 132,
+      "term": "Regulation of Signal Transduction (GO:0009966)",
+      "p_value": 0.16251810952421847,
+      "odds_ratio": 6.028998778998779,
+      "combined_score": 10.954484832022487,
+      "overlap_genes": [
+        "GRK5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.18221727431503282
+    },
+    {
+      "rank": 133,
+      "term": "Adenylate Cyclase-Modulating G Protein-Coupled Receptor Signaling Pathway (GO:0007188)",
+      "p_value": 0.16442349489914748,
+      "odds_ratio": 5.951778179626281,
+      "combined_score": 10.744804031949704,
+      "overlap_genes": [
+        "GRK5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.18296749808326185
+    },
+    {
+      "rank": 134,
+      "term": "Positive Regulation of Cell Motility (GO:2000147)",
+      "p_value": 0.1745174017822425,
+      "odds_ratio": 5.570863918690006,
+      "combined_score": 9.725228829258043,
+      "overlap_genes": [
+        "SPOCK2"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.19275056316247682
+    },
+    {
+      "rank": 135,
+      "term": "Negative Regulation of Multicellular Organismal Process (GO:0051241)",
+      "p_value": 0.17764833319270015,
+      "odds_ratio": 5.461517165005537,
+      "combined_score": 9.437224975721175,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.19475520972236757
+    },
+    {
+      "rank": 136,
+      "term": "Positive Regulation of Signal Transduction (GO:0009967)",
+      "p_value": 0.19252312449171285,
+      "odds_ratio": 4.990628166160081,
+      "combined_score": 8.222254564394706,
+      "overlap_genes": [
+        "CCBE1"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.2095104590056875
+    },
+    {
+      "rank": 137,
+      "term": "Regulation of MAPK Cascade (GO:0043408)",
+      "p_value": 0.19803613768847508,
+      "odds_ratio": 4.83406971035837,
+      "combined_score": 7.827836884473085,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.21369534611502006
+    },
+    {
+      "rank": 138,
+      "term": "Central Nervous System Development (GO:0007417)",
+      "p_value": 0.19925647137751867,
+      "odds_ratio": 4.8005850804485615,
+      "combined_score": 7.744123748980833,
+      "overlap_genes": [
+        "SH3GL3"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.21369534611502006
+    },
+    {
+      "rank": 139,
+      "term": "Inflammatory Response (GO:0006954)",
+      "p_value": 0.20169194109084765,
+      "odds_ratio": 4.734968734968735,
+      "combined_score": 7.580750238715592,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.2147511315211903
+    },
+    {
+      "rank": 140,
+      "term": "Supramolecular Fiber Organization (GO:0097435)",
+      "p_value": 0.21376592746675357,
+      "odds_ratio": 4.431726002703921,
+      "combined_score": 6.837593315591123,
+      "overlap_genes": [
+        "NCKAP5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.22598112332199663
+    },
+    {
+      "rank": 141,
+      "term": "Regulation of Cell Cycle (GO:0051726)",
+      "p_value": 0.22033375323363788,
+      "odds_ratio": 4.280705574912892,
+      "combined_score": 6.475045859329133,
+      "overlap_genes": [
+        "GRK5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.2312723083587121
+    },
+    {
+      "rank": 142,
+      "term": "Regulation of Intracellular Signal Transduction (GO:1902531)",
+      "p_value": 0.2268503435716264,
+      "odds_ratio": 4.139485882848715,
+      "combined_score": 6.140781424856668,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.236435569356343
+    },
+    {
+      "rank": 143,
+      "term": "Positive Regulation of MAPK Cascade (GO:0043410)",
+      "p_value": 0.2501209890076788,
+      "odds_ratio": 3.6950621937429324,
+      "combined_score": 5.120656068117643,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.2582468262525576
+    },
+    {
+      "rank": 144,
+      "term": "Cellular Response to Oxygen-Containing Compound (GO:1901701)",
+      "p_value": 0.25126718229978584,
+      "odds_ratio": 3.6752905886764156,
+      "combined_score": 5.076452619713442,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.2582468262525576
+    },
+    {
+      "rank": 145,
+      "term": "Negative Regulation of Programmed Cell Death (GO:0043069)",
+      "p_value": 0.2671431604807219,
+      "odds_ratio": 3.418791477471184,
+      "combined_score": 4.5127041786478745,
+      "overlap_genes": [
+        "GRK5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.27267026035273684
+    },
+    {
+      "rank": 146,
+      "term": "Negative Regulation of Apoptotic Process (GO:0043066)",
+      "p_value": 0.3144903534723531,
+      "odds_ratio": 2.806595622119816,
+      "combined_score": 3.2466750805496707,
+      "overlap_genes": [
+        "GRK5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.31879844050622097
+    },
+    {
+      "rank": 147,
+      "term": "Positive Regulation of Intracellular Signal Transduction (GO:1902533)",
+      "p_value": 0.41727536613038635,
+      "odds_ratio": 1.9505261027923917,
+      "combined_score": 1.7047772216738726,
+      "overlap_genes": [
+        "AGER"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.42011397406324613
+    },
+    {
+      "rank": 148,
+      "term": "Regulation of Apoptotic Process (GO:0042981)",
+      "p_value": 0.42403681926052583,
+      "odds_ratio": 1.9084604715672677,
+      "combined_score": 1.637335014905793,
+      "overlap_genes": [
+        "GRK5"
+      ],
+      "overlap_count": 1,
+      "adjusted_p_value": 0.42403681926052583
+    }
+  ],
+  "n_terms_returned": 148
+}

@@ -1,0 +1,25 @@
+{
+  "gene": "CCM2L",
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:19+00:00",
+  "source": "MyGene.info v3",
+  "query": {
+    "symbol": "CCM2L",
+    "species": "human"
+  },
+  "hit": {
+    "symbol": "CCM2L",
+    "name": "CCM2 like scaffold protein",
+    "summary": "Predicted to act upstream of or within several processes, including heart development; negative regulation of homotypic cell-cell adhesion; and positive regulation of fibroblast growth factor production. [provided by Alliance of Genome Resources, Apr 2022]",
+    "entrezgene": "140706",
+    "type_of_gene": "protein-coding",
+    "genomic_pos": {
+      "chr": "20",
+      "end": 32032185,
+      "ensemblgene": "ENSG00000101331",
+      "start": 32010392,
+      "strand": 1
+    }
+  },
+  "total_hits": 1
+}

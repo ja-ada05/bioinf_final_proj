@@ -1,0 +1,25 @@
+{
+  "gene": "GPM6A",
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:15+00:00",
+  "source": "MyGene.info v3",
+  "query": {
+    "symbol": "GPM6A",
+    "species": "human"
+  },
+  "hit": {
+    "symbol": "GPM6A",
+    "name": "glycoprotein M6A",
+    "summary": "Predicted to enable calcium channel activity. Involved in neuron migration and stem cell differentiation. Located in extracellular exosome. [provided by Alliance of Genome Resources, Apr 2022]",
+    "entrezgene": "2823",
+    "type_of_gene": "protein-coding",
+    "genomic_pos": {
+      "chr": "4",
+      "end": 176003069,
+      "ensemblgene": "ENSG00000150625",
+      "start": 175632240,
+      "strand": -1
+    }
+  },
+  "total_hits": 1
+}

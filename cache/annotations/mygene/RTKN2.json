@@ -1,0 +1,25 @@
+{
+  "gene": "RTKN2",
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:13+00:00",
+  "source": "MyGene.info v3",
+  "query": {
+    "symbol": "RTKN2",
+    "species": "human"
+  },
+  "hit": {
+    "symbol": "RTKN2",
+    "name": "rhotekin 2",
+    "summary": "Involved in negative regulation of intrinsic apoptotic signaling pathway; positive regulation of NF-kappaB transcription factor activity; and positive regulation of NIK/NF-kappaB signaling. Located in cytoplasm and nucleus. [provided by Alliance of Genome Resources, Apr 2022]",
+    "entrezgene": "219790",
+    "type_of_gene": "protein-coding",
+    "genomic_pos": {
+      "chr": "10",
+      "end": 62268900,
+      "ensemblgene": "ENSG00000182010",
+      "start": 62180806,
+      "strand": -1
+    }
+  },
+  "total_hits": 1
+}

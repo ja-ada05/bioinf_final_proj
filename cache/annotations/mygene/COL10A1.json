@@ -1,0 +1,25 @@
+{
+  "gene": "COL10A1",
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:10+00:00",
+  "source": "MyGene.info v3",
+  "query": {
+    "symbol": "COL10A1",
+    "species": "human"
+  },
+  "hit": {
+    "symbol": "COL10A1",
+    "name": "collagen type X alpha 1 chain",
+    "summary": "This gene encodes the alpha chain of type X collagen, a short chain collagen expressed by hypertrophic chondrocytes during endochondral ossification. Unlike type VIII collagen, the other short chain collagen, type X collagen is a homotrimer. Mutations in this gene are associated with Schmid type metaphyseal chondrodysplasia (SMCD) and Japanese type spondylometaphyseal dysplasia (SMD). [provided by RefSeq, Jul 2008].",
+    "entrezgene": "1300",
+    "type_of_gene": "protein-coding",
+    "genomic_pos": {
+      "chr": "6",
+      "end": 116158747,
+      "ensemblgene": "ENSG00000123500",
+      "start": 116118909,
+      "strand": -1
+    }
+  },
+  "total_hits": 1
+}

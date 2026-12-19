@@ -1,0 +1,25 @@
+{
+  "gene": "CA4",
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:19+00:00",
+  "source": "MyGene.info v3",
+  "query": {
+    "symbol": "CA4",
+    "species": "human"
+  },
+  "hit": {
+    "symbol": "CA4",
+    "name": "carbonic anhydrase 4",
+    "summary": "Carbonic anhydrases (CAs) are a large family of zinc metalloenzymes that catalyze the reversible hydration of carbon dioxide. They participate in a variety of biological processes, including respiration, calcification, acid-base balance, bone resorption, and the formation of aqueous humor, cerebrospinal fluid, saliva, and gastric acid. They show extensive diversity in tissue distribution and in their subcellular localization. This gene encodes a glycosylphosphatidyl-inositol-anchored membrane isozyme expressed on the luminal surfaces of pulmonary (and certain other) capillaries and proximal renal tubules. Its exact function is not known; however, it may have a role in inherited renal abnormalities of bicarbonate transport. [provided by RefSeq, Jul 2008].",
+    "entrezgene": "762",
+    "type_of_gene": "protein-coding",
+    "genomic_pos": {
+      "chr": "17",
+      "end": 60178085,
+      "ensemblgene": "ENSG00000167434",
+      "start": 60147838,
+      "strand": 1
+    }
+  },
+  "total_hits": 1
+}

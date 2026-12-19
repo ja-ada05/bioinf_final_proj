@@ -1,0 +1,25 @@
+{
+  "gene": "GRK5",
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:18+00:00",
+  "source": "MyGene.info v3",
+  "query": {
+    "symbol": "GRK5",
+    "species": "human"
+  },
+  "hit": {
+    "symbol": "GRK5",
+    "name": "G protein-coupled receptor kinase 5",
+    "summary": "This gene encodes a member of the guanine nucleotide-binding protein (G protein)-coupled receptor kinase subfamily of the Ser/Thr protein kinase family. The protein phosphorylates the activated forms of G protein-coupled receptors thus initiating their deactivation. It has also been shown to play a role in regulating the motility of polymorphonuclear leukocytes (PMNs). [provided by RefSeq, Jul 2008].",
+    "entrezgene": "2869",
+    "type_of_gene": "protein-coding",
+    "genomic_pos": {
+      "chr": "10",
+      "end": 119459758,
+      "ensemblgene": "ENSG00000198873",
+      "start": 119207538,
+      "strand": 1
+    }
+  },
+  "total_hits": 1
+}

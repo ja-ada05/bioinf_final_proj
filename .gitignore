@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+pip-build-tracker-*/
+pip-ephem-wheel-cache-*/
+pip-install-*/
+
+# cache/ is intentionally retained for the offline demo. If committing this
+# project to a size-limited remote, store the large cache externally or use LFS.

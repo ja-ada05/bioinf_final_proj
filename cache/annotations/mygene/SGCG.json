@@ -1,0 +1,25 @@
+{
+  "gene": "SGCG",
+  "status": "ok",
+  "fetched_at": "2026-12-18T03:59:22+00:00",
+  "source": "MyGene.info v3",
+  "query": {
+    "symbol": "SGCG",
+    "species": "human"
+  },
+  "hit": {
+    "symbol": "SGCG",
+    "name": "sarcoglycan gamma",
+    "summary": "This gene encodes gamma-sarcoglycan, one of several sarcolemmal transmembrane glycoproteins that interact with dystrophin. The dystrophin-glycoprotein complex (DGC) spans the sarcolemma and is comprised of dystrophin, syntrophin, alpha- and beta-dystroglycans and sarcoglycans. The DGC provides a structural link between the subsarcolemmal cytoskeleton and the extracellular matrix of muscle cells. Defects in the encoded protein can lead to early onset autosomal recessive muscular dystrophy, in particular limb-girdle muscular dystrophy, type 2C (LGMD2C). [provided by RefSeq, Oct 2008].",
+    "entrezgene": "6445",
+    "type_of_gene": "protein-coding",
+    "genomic_pos": {
+      "chr": "13",
+      "end": 23325958,
+      "ensemblgene": "ENSG00000102683",
+      "start": 23160011,
+      "strand": 1
+    }
+  },
+  "total_hits": 1
+}
